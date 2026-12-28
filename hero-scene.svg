@@ -1,17 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">DAVIT533 — Architect of the Potato Kingdom</title>
-<desc id="desc">Neon command deck with animated circuitry, perspective grid and a golden potato reactor. JavaScript, autonomous bots and cloud infrastructure.</desc>
+<desc id="desc">Typewritten field notes with animated circuitry, a sketched orbit and a crowned golden potato reactor. JavaScript, autonomous bots and cloud infrastructure.</desc>
 <defs>
- <linearGradient id="bg" x2="900" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#06080f"/><stop offset="1" stop-color="#1e1035"/></linearGradient>
- <linearGradient id="edge"><stop stop-color="#00f5d4"/><stop offset=".55" stop-color="#263654"/><stop offset="1" stop-color="#ff007f"/></linearGradient>
+ <linearGradient id="bg" x2="900" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#090e16"/><stop offset="1" stop-color="#21172b"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#70d9c4"/><stop offset=".55" stop-color="#263654"/><stop offset="1" stop-color="#df6d9d"/></linearGradient>
  <linearGradient id="gold" x1="-40" y1="-60" x2="40" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0af"/><stop offset=".48" stop-color="#ffd166"/><stop offset="1" stop-color="#ad5e26"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#00f5d4" stop-opacity=".18"/><stop offset="1" stop-color="#00f5d4" stop-opacity="0"/></radialGradient>
+ <radialGradient id="halo"><stop stop-color="#70d9c4" stop-opacity=".18"/><stop offset="1" stop-color="#70d9c4" stop-opacity="0"/></radialGradient>
  <filter id="bloom" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
- <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#8994c0" opacity=".2"/></pattern>
+ <pattern id="dots" width="96" height="72" patternUnits="userSpaceOnUse"><path d="M8 13h11M59 49h5M28 63h2" stroke="#d4c6a7" stroke-width=".5" opacity=".12"/></pattern>
+ <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M0 0V7" stroke="#8a542e" stroke-width="1" opacity=".4"/></pattern>
  <clipPath id="panel"><rect x="1" y="1" width="898" height="358" rx="18"/></clipPath>
 </defs>
 <style>
- text{font-family:Consolas,"Liberation Mono",monospace}
+ text{font-family:"American Typewriter","Courier New",Courier,monospace}
+ .note{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+ .label{font-family:"Trebuchet MS","Segoe UI",sans-serif;font-weight:600}
+ .ink{stroke-linecap:round;stroke-linejoin:round}
  .spin{animation:spin 32s linear infinite;transform-box:fill-box;transform-origin:center}
  .reverse{animation:spin 22s linear infinite reverse;transform-box:fill-box;transform-origin:center}
  .pulse{animation:pulse 4s ease-in-out infinite}
@@ -28,44 +32,57 @@
 <g clip-path="url(#panel)">
  <rect width="900" height="360" fill="url(#bg)"/><rect width="900" height="360" fill="url(#dots)"/>
  <ellipse cx="714" cy="176" rx="187" ry="180" fill="url(#halo)"/>
- <g class="grid" stroke="#7862b6" stroke-width=".6" opacity=".22">
+ <g class="grid" stroke="#9b8fa9" stroke-width=".6" opacity=".11">
  <path d="M0 266H900M0 280H900M0 303H900M0 337H900M450 244L-250 360M450 244L0 360M450 244L210 360M450 244L370 360M450 244L530 360M450 244L690 360M450 244L900 360M450 244L1150 360"/>
  </g>
- <path d="M32 62H510L539 91H578M34 287H329L351 309H552L578 283M795 52H853V109M824 274H861V309H792" stroke="#00f5d4" opacity=".18"/>
- <path class="flow" d="M32 62H510L539 91H578M34 287H329L351 309H552L578 283" stroke="#00f5d4" stroke-dasharray="12 78" opacity=".7"/>
- <path class="flow" d="M795 52H853V109M824 274H861V309H792" stroke="#ff007f" stroke-dasharray="9 81"/>
- <path d="M32 34H53M32 34V46M868 34H847M868 34V46M32 326H53M32 326V314M868 326H847M868 326V314" stroke="#00f5d4"/>
- <g font-size="9" letter-spacing="2" fill="#8493b2"><text x="64" y="38">POTATO KINGDOM / COMMAND DECK</text><text x="718" y="38">SECTOR // 533</text></g>
- <circle class="pulse" cx="45" cy="88" r="3" fill="#00f5d4"/>
- <text x="58" y="92" fill="#00f5d4" font-size="10" letter-spacing="2">SYSTEM ONLINE / BUILD WITHOUT LIMITS</text>
- <text x="39" y="161" fill="#00f5d4" font-size="66" font-weight="700" letter-spacing="-3" opacity=".15" filter="url(#bloom)">DAVIT533</text>
- <text x="39" y="158" fill="#eef7ff" font-size="66" font-weight="700" letter-spacing="-3">DAVIT<tspan fill="#00f5d4">533</tspan></text>
- <text x="42" y="192" fill="#ffd166" font-size="13" letter-spacing=".4">&gt; ARCHITECT OF THE POTATO KINGDOM</text>
- <text x="42" y="222" fill="#a9b8d0" font-size="11.5">JavaScript • Autonomous Bots • Cloud Infrastructure</text>
- <g font-size="10" letter-spacing="1" fill="#00f5d4">
- <rect x="42" y="247" width="89" height="28" rx="5" fill="#00f5d4" fill-opacity=".07" stroke="#00f5d4" stroke-opacity=".45"/><text x="56" y="265">NODE.JS</text>
- <rect x="141" y="247" width="115" height="28" rx="5" fill="#00f5d4" fill-opacity=".07" stroke="#00f5d4" stroke-opacity=".45"/><text x="155" y="265">CLOUDFLARE</text>
- <rect x="266" y="247" width="83" height="28" rx="5" fill="#ff007f" fill-opacity=".08" stroke="#ff007f" stroke-opacity=".6"/><text x="280" y="265" fill="#ff76ba">RENDER</text>
+ <path d="M32 62H510L539 91H578M34 287H329L351 309H552L578 283M795 52H853V109M824 274H861V309H792" stroke="#70d9c4" opacity=".18"/>
+ <path class="flow" d="M32 62H510L539 91H578M34 287H329L351 309H552L578 283" stroke="#70d9c4" stroke-dasharray="12 78" opacity=".7"/>
+ <path class="flow" d="M795 52H853V109M824 274H861V309H792" stroke="#df6d9d" stroke-dasharray="9 81"/>
+ <path d="M32 34H53M32 34V46M868 34H847M868 34V46M32 326H53M32 326V314M868 326H847M868 326V314" stroke="#70d9c4"/>
+ <g font-size="9" letter-spacing="2" fill="#8493b2"><text x="64" y="38">POTATO KINGDOM / FIELD NOTES</text><text x="718" y="38">VOL. 01 / 533</text></g>
+ <circle class="pulse" cx="45" cy="88" r="3" fill="#70d9c4"/>
+ <text x="58" y="92" fill="#70d9c4" font-size="10" letter-spacing="1">A SMALL KINGDOM. A LOT OF JAVASCRIPT.</text>
+ <text x="39" y="159" fill="#f3ead6" font-size="64" font-weight="400" letter-spacing="-4" aria-label="DAVIT533"><tspan rotate="-2">D</tspan><tspan dy="1" rotate="1">A</tspan><tspan dy="-2">V</tspan><tspan dy="2" rotate="-1">I</tspan><tspan dy="-1">T</tspan><tspan fill="#70d9c4" letter-spacing="-3">533</tspan></text>
+ <path class="ink" d="M43 168Q176 171 307 166M44 171L129 172" stroke="#70d9c4" stroke-width="1.2" opacity=".7"/>
+ <text x="42" y="192" fill="#ffd166" font-size="12.5" letter-spacing="0">&gt; ARCHITECT OF THE POTATO KINGDOM</text>
+ <text x="42" y="222" fill="#bbb9b3" font-size="11.5">JavaScript • Autonomous Bots • Cloud Infrastructure</text>
+ <g class="label" font-size="10" letter-spacing=".7" fill="#70d9c4">
+ <rect x="42" y="247" width="89" height="28" rx="2" fill="#70d9c4" fill-opacity=".07" stroke="#70d9c4" stroke-opacity=".45"/><text x="56" y="265">NODE.JS</text>
+ <rect x="141" y="247" width="115" height="28" rx="2" fill="#70d9c4" fill-opacity=".07" stroke="#70d9c4" stroke-opacity=".45"/><text x="155" y="265">CLOUDFLARE</text>
+ <rect x="266" y="247" width="83" height="28" rx="2" fill="#df6d9d" fill-opacity=".08" stroke="#df6d9d" stroke-opacity=".6"/><text x="280" y="265" fill="#df9db7">RENDER</text>
  </g>
  <g transform="translate(716 174)">
- <circle r="122" stroke="#00f5d4" stroke-opacity=".12"/><circle r="95" stroke="#ff007f" stroke-opacity=".2"/>
- <g class="spin"><circle r="113" stroke="#00f5d4" stroke-width="2" stroke-dasharray="42 8 3 8" opacity=".65"/><circle cx="113" r="4" fill="#00f5d4"/><circle cx="-113" r="3" fill="#ffd166"/></g>
- <g class="reverse"><circle r="98" stroke="#ff007f" stroke-width="3" stroke-dasharray="52 102"/><circle cy="-98" r="4" fill="#ff007f"/></g>
- <circle r="79" stroke="#ffd166" stroke-opacity=".4" stroke-dasharray="1 9"/>
- <path d="M-138 0H-123M123 0H138M0-138V-123M0 123V138" stroke="#00f5d4"/>
- <ellipse cy="67" rx="43" ry="7" fill="#00f5d4" opacity=".2" filter="url(#bloom)"/>
+ <path class="ink" d="M-113-46C-91-108-17-140 53-110C118-85 143-9 110 59C86 112 19 136-43 113C-99 92-130 36-119-19" stroke="#87b8b3" stroke-opacity=".36"/>
+ <path class="ink" d="M-116-43C-91-111-12-136 48-112M107 64Q64 133-18 122" stroke="#d8cfb6" stroke-opacity=".2"/>
+ <g class="spin"><circle r="113" stroke="#70d9c4" stroke-width="2" stroke-dasharray="42 8 3 8" opacity=".65"/><circle cx="113" r="4" fill="#70d9c4"/><circle cx="-113" r="3" fill="#ffd166"/></g>
+ <g class="reverse"><circle r="98" stroke="#df6d9d" stroke-width="3" stroke-dasharray="52 102"/><circle cy="-98" r="4" fill="#df6d9d"/></g>
+ <path d="M-83-32L-79-30M-87-18L-82-17M-87-4H-83M79 31L83 33M82 18L87 19M84 4H89" stroke="#d8c18d" stroke-width="1.5"/>
+ <path d="M-138 0H-123M123 0H138M0-138V-123M0 123V138" stroke="#70d9c4"/>
+ <ellipse cy="67" rx="43" ry="7" fill="#70d9c4" opacity=".2" filter="url(#bloom)"/>
  <g class="float">
+ <path class="ink" d="M-33-56L-40-82L-17-71L-3-94L10-71L33-84L27-56" fill="#caa65b" stroke="#f2d690" stroke-width="1.5"/>
+ <path d="M-29-61L-33-72M-20-63L-24-68M-9-64L-4-81M5-63L7-69M19-63L24-74" stroke="#7d542a" stroke-width="1.3"/>
+ <circle cx="-3" cy="-72" r="2" fill="#70d9c4"/>
  <path d="M-31-49C-8-72 30-56 36-29C42-7 54 10 40 37C27 63-5 67-27 48C-47 31-53 3-42-19Z" fill="#ffd166" opacity=".4" filter="url(#bloom)"/>
  <path d="M-31-49C-8-72 30-56 36-29C42-7 54 10 40 37C27 63-5 67-27 48C-47 31-53 3-42-19Z" fill="url(#gold)" stroke="#ffe7a0" stroke-width="1.5"/>
+ <path d="M-36 13C-32 34-22 45-7 50L-19 53C-35 44-44 25-43 10Z" fill="url(#hatch)"/>
+ <path class="ink" d="M-31 26L-27 35M-25 36L-22 41M30 12L33 17M31 21L33 25" stroke="#a56e37" stroke-width="1"/>
  <path d="M-29-35Q-16-51-1-47" stroke="#fff3c4" stroke-width="3" stroke-linecap="round" opacity=".7"/>
  <g fill="#955c30" opacity=".5"><ellipse cx="-25" cy="16" rx="3" ry="2"/><ellipse cx="22" cy="28" rx="2" ry="3"/><ellipse cx="13" cy="-39" rx="2" ry="3"/><ellipse cx="-8" cy="43" rx="3" ry="2"/></g>
- <path d="M-42-18L-23-24H27L43-15L36 5L-28 9L-43 0Z" fill="#071923" stroke="#00f5d4" stroke-width="2"/>
- <path d="M-30-10H28L19-1H-23Z" fill="#00f5d4" opacity=".9"/><path d="M-9-10L-17 2M2-10L-6 2" stroke="#efffff" opacity=".6"/>
- <path d="M-8 26Q3 32 14 23" stroke="#754421" stroke-width="2" stroke-linecap="round"/>
+ <path d="M-42-18L-23-24H27L43-15L36 5L-28 9L-43 0Z" fill="#071923" stroke="#70d9c4" stroke-width="2"/>
+ <path d="M-30-10H28L19-1H-23Z" fill="#70d9c4" opacity=".9"/><path d="M-9-10L-17 2M2-10L-6 2" stroke="#efffff" opacity=".6"/>
+ <path d="M-10 24Q1 34 16 21" stroke="#754421" stroke-width="2" stroke-linecap="round"/>
  </g>
  </g>
- <text x="716" y="320" text-anchor="middle" fill="#ffd166" font-size="9" letter-spacing="2">GOLDEN CORE / STABLE</text>
- <text x="42" y="324" fill="#657998" font-size="9" letter-spacing="1">JS // BOT SYSTEMS // EDGE NETWORKS</text>
+ <g transform="rotate(-5 804 250)">
+ <text class="note" x="793" y="253" fill="#dfc9a2" font-size="15">the boss.</text>
+ <path class="ink" d="M793 260Q774 269 760 241L768 246M760 241L760 251" stroke="#dfc9a2" stroke-width="1.2"/>
+ </g>
+ <g transform="rotate(-2 716 312)">
+ <path d="M643 300L790 297L791 323L642 325Z" fill="#e4d4af" fill-opacity=".08" stroke="#b9a581" stroke-opacity=".5"/>
+ <text x="716" y="315" text-anchor="middle" fill="#d6c29a" font-size="10" letter-spacing=".6">CERTIFIED POTATO.</text>
+ </g>
+ <text x="42" y="324" fill="#657998" font-size="9" letter-spacing=".3">BUILT WITH CURIOSITY. POWERED BY POTATOES.</text>
 </g>
 <rect x="1" y="1" width="898" height="358" rx="18" stroke="url(#edge)" stroke-opacity=".65"/>
 <path d="M300 1H395M505 359H600" stroke="#ffd166" stroke-width="2"/>
