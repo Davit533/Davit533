@@ -1,11 +1,19 @@
 <div align="center">
-  <img src="./terminal.svg" width="100%" alt="Davit533 Interactive Terminal" />
 
-  <br/><br/>
+# 🥔 Davit533 // Potato King
 
-  <h3>
-    <a href="https://github.com!">
-      ✍️ Click here to sign my live terminal
-    </a>
-  </h3>
+**Building bots, web apps & cool stuff in JavaScript**
+
+<!-- TERMINAL-START -->
+```text
+========================================================================
+  DAVIT533 // POTATO KING   |   LIVE VISITOR TERMINAL (1 SIGNATURES)
+========================================================================
+> @Davit533: Welcome to the Potato Kingdom terminal!
+========================================================================
+```
+<!-- TERMINAL-END -->
+
+### [✍️ Click here to sign my live terminal](https://github.com!)
+
 </div>
