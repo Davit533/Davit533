@@ -3,7 +3,9 @@
 
   <br/><br/>
 
-  <a href="https://github.com!">
-    <img src="https://shields.io" alt="Sign My Terminal" />
-  </a>
+  <h3>
+    <a href="https://github.com!">
+      ✍️ Click here to sign my live terminal
+    </a>
+  </h3>
 </div>
