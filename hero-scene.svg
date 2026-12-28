@@ -1,94 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" fill="none" role="img" aria-labelledby="title desc">
-<title id="title">Davit533 — Midnight operations desktop</title>
-<desc id="desc">Fictional FBI-inspired Linux desktop. Animated simulated security cameras, deployment terminal and system monitor. A visual scene, not a live surveillance service.</desc>
+<title id="title">Davit533 — green phosphor desktop</title><desc id="desc">An aesthetic-only retro hacker desktop with fictional consoles, animated network connections, signal graphs and a simulated corridor camera. All panels are decorative.</desc>
 <defs>
- <linearGradient id="wall" x2="900" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#101a25"/><stop offset=".5" stop-color="#101b22"/><stop offset="1" stop-color="#050a10"/></linearGradient>
- <radialGradient id="light"><stop stop-color="#2b4949" stop-opacity=".5"/><stop offset="1" stop-color="#0a121a" stop-opacity="0"/></radialGradient>
- <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#93c5a8" stroke-opacity=".05"/></pattern>
- <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#9bb9b8" stroke-opacity=".035"/></pattern>
- <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0L6 6" stroke="#80978f" stroke-opacity=".1"/></pattern>
- <clipPath id="outer"><rect x="1" y="1" width="898" height="558" rx="12"/></clipPath>
- <clipPath id="log"><rect x="51" y="218" width="464" height="243"/></clipPath>
- <clipPath id="cam1"><rect x="564" y="227" width="271" height="105" rx="2"/></clipPath>
- <clipPath id="cam2"><rect x="564" y="345" width="271" height="105" rx="2"/></clipPath>
+<radialGradient id="glow"><stop stop-color="#073900"/><stop offset="1" stop-color="#000"/></radialGradient>
+<pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#23ff00" stroke-opacity=".06"/></pattern>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#15ed00" stroke-opacity=".2"/></pattern>
+<pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#23ff00" stroke-opacity=".09"/></pattern>
+<clipPath id="remote"><rect x="20" y="43" width="255" height="171"/></clipPath>
+<clipPath id="compile"><rect x="139" y="302" width="258" height="122"/></clipPath>
+<clipPath id="wave"><rect x="425" y="337" width="190" height="134"/></clipPath>
+<clipPath id="cam1"><rect x="564" y="227" width="271" height="105"/></clipPath>
 </defs>
 <style>
- text{font-family:"American Typewriter","Courier New",Courier,monospace}
- .ui{font-family:"Trebuchet MS","Segoe UI",sans-serif}
- .cursor{animation:blink 1.2s steps(1,end) infinite}
- .rec{animation:rec 3s ease-in-out infinite}
- .scan{animation:scan 7s linear infinite}
- .walk{animation:walk 14s linear infinite}
- .logs{animation:logs 24s linear infinite}
- .packet{animation:packet 3s linear infinite}
- @keyframes blink{50%{opacity:0}}
- @keyframes rec{50%{opacity:.35}}
- @keyframes scan{from{transform:translateY(-100px)}to{transform:translateY(110px)}}
- @keyframes walk{from{transform:translateX(-28px)}to{transform:translateX(250px)}}
- @keyframes logs{from{transform:translateY(0)}to{transform:translateY(-224px)}}
- @keyframes packet{to{stroke-dashoffset:-60}}
- @media(prefers-reduced-motion:reduce){.cursor,.rec,.scan,.walk,.logs,.packet{animation:none}}
+text{font-family:"Courier New",Courier,monospace}
+.scroll{animation:scroll 18s linear infinite}.code{animation:code 10s linear infinite}
+.cursor{animation:blink 1.1s steps(1,end) infinite}.rec{animation:pulse 3s ease-in-out infinite}
+.network{animation:pulse 5s ease-in-out infinite}.signal{animation:signal 8s linear infinite}
+.scan{animation:scan 7s linear infinite}.walk{animation:walk 14s linear infinite}
+@keyframes scroll{to{transform:translateY(-112px)}}@keyframes code{to{transform:translateY(-112px)}}
+@keyframes blink{50%{opacity:0}}@keyframes pulse{50%{opacity:.35}}
+@keyframes signal{to{transform:translateX(-190px)}}
+@keyframes scan{from{transform:translateY(-100px)}to{transform:translateY(110px)}}
+@keyframes walk{from{transform:translateX(-28px)}to{transform:translateX(250px)}}
+@media(prefers-reduced-motion:reduce){.scroll,.code,.cursor,.rec,.network,.signal,.scan,.walk{animation:none}}
 </style>
-<g clip-path="url(#outer)">
- <rect width="900" height="560" fill="url(#wall)"/><ellipse cx="627" cy="209" rx="390" ry="300" fill="url(#light)"/><rect width="900" height="560" fill="url(#mesh)"/>
- <!-- Wallpaper: a deliberately original fictional insignia, not an official seal. -->
- <g transform="translate(688 124)" opacity=".42">
- <circle r="75" stroke="#b8aa79" stroke-width="1"/><circle r="68" stroke="#b8aa79" stroke-width=".6" stroke-dasharray="2 4"/>
- <path d="M-50-27L0-42L50-27V10Q45 47 0 64Q-45 47-50 10Z" fill="#0c1720" stroke="#b8aa79"/>
- <path d="M-41-15H41M-36 24H36" stroke="#b8aa79" stroke-opacity=".4"/>
- <text y="14" text-anchor="middle" font-size="38" font-weight="700" fill="#c2b785" letter-spacing="1">FBI</text>
- <text y="-49" text-anchor="middle" font-size="7" fill="#c2b785" letter-spacing="2">CYBER OPERATIONS</text>
- <text y="43" text-anchor="middle" font-size="7" fill="#c2b785" letter-spacing="1">FICTIONAL / 533</text>
- </g>
- <text x="44" y="76" fill="#738d92" font-size="9" letter-spacing="2">PERSONAL WORKSTATION / POTATO-PRIME</text>
- <text x="41" y="120" fill="#e0e6d6" font-size="43" letter-spacing="-2">davit533<tspan fill="#8cbfab">_</tspan></text>
- <text x="44" y="144" fill="#a9b59e" font-size="11">architect of the potato kingdom.</text>
- <path d="M45 157H338" stroke="#b3aa7b" stroke-opacity=".3"/>
- <text x="790" y="111" fill="#a5ad9a" font-size="8" transform="rotate(90 790 111)" letter-spacing="2">NIGHT SHIFT — VOL. 01</text>
- <!-- Linux panel -->
- <rect width="900" height="28" fill="#070c12"/><path d="M0 28H900" stroke="#3c4c52"/>
- <g class="ui" fill="#b6c1c2" font-size="10"><text x="17" y="18" fill="#b6ce9e">◈</text><text x="37" y="18">Applications</text><text x="116" y="18">Places</text><text x="169" y="18" fill="#61777b">|</text><text x="185" y="18">davit533 @ potato-prime</text><text x="685" y="18">VPN: LOCAL</text><text x="776" y="18">02:53 AM</text><text x="852" y="18">◉</text></g>
- <!-- Desktop shortcut -->
- <g transform="translate(846 58)" stroke="#8ca6a0"><path d="M-12 0H-2L2 4H13V23H-12Z" fill="#233a3a"/><path d="M-10 9H11"/></g>
- <text x="846" y="98" text-anchor="middle" fill="#a6b4ae" font-size="8">case_files</text>
- <!-- Terminal shadow + frame -->
- <rect x="40" y="182" width="509" height="306" rx="7" fill="#000" opacity=".3"/>
- <rect x="34" y="176" width="509" height="306" rx="7" fill="#0a1015" stroke="#586667"/>
- <path d="M41 176H536Q543 176 543 183V205H34V183Q34 176 41 176Z" fill="#202c32"/>
- <g class="ui" font-size="10" fill="#c4ceca"><text x="49" y="195">terminal</text><text x="173" y="195" fill="#829a99">davit533@potato-prime: ~</text><text x="487" y="195">−</text><text x="508" y="195">□</text><text x="526" y="195">×</text></g>
- <g clip-path="url(#log)" font-size="10.5">
- <g class="logs">
- <text x="51" y="234" fill="#9fc4a1">davit533@potato-prime<tspan fill="#c9d0c4">:~$ ./kingdom --watch</tspan></text>
- <text x="51" y="257" fill="#e2d6a7">  POTATO KINGDOM / deployment console</text>
- <text x="51" y="279" fill="#738c8d">  ---------------------------------------</text>
- <text x="51" y="302" fill="#b4bfb5">[02:53:01] loading JavaScript runtime</text>
- <text x="51" y="324" fill="#8fc5a9">[02:53:02] node.js ................ ready</text>
- <text x="51" y="346" fill="#8fc5a9">[02:53:03] cloudflare workers ..... online</text>
- <text x="51" y="368" fill="#8fc5a9">[02:53:04] render services ........ healthy</text>
- <text x="51" y="390" fill="#b4bfb5">[02:53:05] autonomous bots ....... listening</text>
- <text x="51" y="412" fill="#e2d6a7">[02:53:06] deploying one more little fix.</text>
- <text x="51" y="434" fill="#8fc5a9">[02:53:07] build complete. all systems green.</text>
- <text x="51" y="458" fill="#9fc4a1">davit533@potato-prime<tspan fill="#c9d0c4">:~$ ./kingdom --watch</tspan></text>
- <text x="51" y="481" fill="#e2d6a7">  POTATO KINGDOM / deployment console</text>
- <text x="51" y="503" fill="#738c8d">  ---------------------------------------</text>
- <text x="51" y="526" fill="#b4bfb5">[02:53:01] loading JavaScript runtime</text>
- <text x="51" y="548" fill="#8fc5a9">[02:53:02] node.js ................ ready</text>
- <text x="51" y="570" fill="#8fc5a9">[02:53:03] cloudflare workers ..... online</text>
- <text x="51" y="592" fill="#8fc5a9">[02:53:04] render services ........ healthy</text>
- <text x="51" y="614" fill="#b4bfb5">[02:53:05] autonomous bots ....... listening</text>
- <text x="51" y="636" fill="#e2d6a7">[02:53:06] deploying one more little fix.</text>
- <text x="51" y="658" fill="#8fc5a9">[02:53:07] build complete. all systems green.</text>
- </g>
- </g>
- <rect x="508" y="448" width="6" height="11" fill="#b0d0a6" class="cursor"/>
- <!-- Camera window -->
- <rect x="556" y="194" width="291" height="280" rx="6" fill="#000" opacity=".35"/>
- <rect x="552" y="188" width="295" height="280" rx="6" fill="#0b1317" stroke="#66736e"/>
- <path d="M559 188H840Q847 188 847 195V216H552V195Q552 188 559 188Z" fill="#27322f"/>
- <text class="ui" x="566" y="206" fill="#c7d0c4" font-size="10">camera-monitor / simulated feeds</text>
- <text class="ui" x="828" y="206" fill="#b6bfb8" font-size="11">×</text>
- <!-- Camera 01: architectural corridor -->
- <g clip-path="url(#cam1)">
+<rect width="900" height="560" fill="#000"/><ellipse cx="450" cy="275" rx="385" ry="270" fill="url(#glow)"/>
+<!-- Abstract, manually drawn continental silhouette for the wallpaper. -->
+<g fill="#0b5005" opacity=".45" stroke="#0c6804">
+<path d="M185 93L207 65L250 58L280 78L300 109L281 132L249 140L251 169L227 184L216 158L193 142L203 122Z"/>
+<path d="M249 190L277 205L288 235L272 265L270 301L249 321L239 288L227 267L233 240L220 216Z"/>
+<path d="M374 97L411 79L450 88L472 71L514 80L541 65L594 84L612 109L649 118L663 151L639 169L613 156L578 176L553 155L529 163L502 140L480 143L463 125L442 145L419 125L388 125Z"/>
+<path d="M408 151L440 139L471 159L487 192L470 229L447 265L427 249L425 211L403 191Z"/>
+<path d="M604 248L635 236L665 259L649 283L612 280Z"/>
+</g>
+<g transform="translate(454 269)" opacity=".3" stroke="#15ed00"><circle r="86"/><circle r="78"/><path d="M-49-28L0-46L49-28V13Q43 48 0 63Q-43 48-49 13Z"/><text y="16" fill="#15ed00" stroke="none" text-anchor="middle" font-size="42" font-weight="700">FBI</text><text y="-58" fill="#15ed00" stroke="none" text-anchor="middle" font-size="8" letter-spacing="2">POTATO CYBER DIVISION</text></g>
+<g><rect x="482" y="117" width="260" height="175" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M482 137H742" stroke="#15ed00"/><rect x="483" y="118" width="258" height="19" fill="#15ed00"/><text x="489" y="131" fill="#000" font-size="10" font-weight="700">Neural Network Tracing</text><text x="694" y="131" fill="#000" font-size="12" font-weight="700">_ □ ×</text><g class="network" stroke="#15ed00" stroke-opacity=".45" stroke-width=".7"><path d="M495 219L510 177"/><path d="M495 219L554 192"/><path d="M495 219L608 202"/><path d="M510 177L534 140"/><path d="M510 177L575 158"/><path d="M510 177L631 151"/><path d="M534 140L554 192"/><path d="M534 140L589 240"/><path d="M534 140L658 226"/><path d="M554 192L575 158"/><path d="M554 192L608 202"/><path d="M554 192L677 161"/><path d="M575 158L589 240"/><path d="M575 158L631 151"/><path d="M575 158L697 139"/><path d="M589 240L608 202"/><path d="M589 240L658 226"/><path d="M589 240L720 178"/><path d="M608 202L631 151"/><path d="M608 202L677 161"/><path d="M608 202L730 250"/><path d="M631 151L658 226"/><path d="M631 151L697 139"/><path d="M631 151L685 270"/><path d="M658 226L677 161"/><path d="M658 226L720 178"/><path d="M658 226L642 252"/><path d="M677 161L697 139"/><path d="M677 161L730 250"/><path d="M677 161L600 274"/><path d="M697 139L720 178"/><path d="M697 139L685 270"/><path d="M697 139L550 259"/><path d="M720 178L730 250"/><path d="M720 178L642 252"/><path d="M720 178L520 272"/><path d="M730 250L685 270"/><path d="M730 250L600 274"/><path d="M730 250L495 219"/><path d="M685 270L642 252"/><path d="M685 270L550 259"/><path d="M685 270L510 177"/><path d="M642 252L600 274"/><path d="M642 252L520 272"/><path d="M642 252L534 140"/><path d="M600 274L550 259"/><path d="M600 274L495 219"/><path d="M600 274L554 192"/><path d="M550 259L520 272"/><path d="M550 259L510 177"/><path d="M550 259L575 158"/><path d="M520 272L495 219"/><path d="M520 272L534 140"/><path d="M520 272L589 240"/></g><g fill="#26ff00"><circle class="rec" cx="495" cy="219" r="1.7"/><circle class="rec" cx="510" cy="177" r="1.7"/><circle class="rec" cx="534" cy="140" r="1.7"/><circle class="rec" cx="554" cy="192" r="1.7"/><circle class="rec" cx="575" cy="158" r="1.7"/><circle class="rec" cx="589" cy="240" r="1.7"/><circle class="rec" cx="608" cy="202" r="1.7"/><circle class="rec" cx="631" cy="151" r="1.7"/><circle class="rec" cx="658" cy="226" r="1.7"/><circle class="rec" cx="677" cy="161" r="1.7"/><circle class="rec" cx="697" cy="139" r="1.7"/><circle class="rec" cx="720" cy="178" r="1.7"/><circle class="rec" cx="730" cy="250" r="1.7"/><circle class="rec" cx="685" cy="270" r="1.7"/><circle class="rec" cx="642" cy="252" r="1.7"/><circle class="rec" cx="600" cy="274" r="1.7"/><circle class="rec" cx="550" cy="259" r="1.7"/><circle class="rec" cx="520" cy="272" r="1.7"/></g></g>
+<g><rect x="12" y="18" width="270" height="208" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M12 38H282" stroke="#15ed00"/><rect x="13" y="19" width="268" height="19" fill="#15ed00"/><text x="19" y="32" fill="#000" font-size="10" font-weight="700">Remote Connection</text><text x="234" y="32" fill="#000" font-size="12" font-weight="700">_ □ ×</text><g clip-path="url(#remote)"><g class="scroll"><text x="26" y="60" fill="#15ed00" font-size="8.6">davit533@potato-prime:~$ ./kingdom</text><text x="26" y="76" fill="#15ed00" font-size="8.6">[ OK ] JavaScript runtime loaded</text><text x="26" y="92" fill="#15ed00" font-size="8.6">[ OK ] node.js services online</text><text x="26" y="108" fill="#15ed00" font-size="8.6">[ OK ] cloudflare edge connected</text><text x="26" y="124" fill="#15ed00" font-size="8.6">[ OK ] render deployment queued</text><text x="26" y="140" fill="#15ed00" font-size="8.6">[ .. ] autonomous bots listening</text><text x="26" y="156" fill="#15ed00" font-size="8.6">[ OK ] build complete / 533</text><text x="26" y="172" fill="#15ed00" font-size="8.6">davit533@potato-prime:~$ ./kingdom</text><text x="26" y="188" fill="#15ed00" font-size="8.6">[ OK ] JavaScript runtime loaded</text><text x="26" y="204" fill="#15ed00" font-size="8.6">[ OK ] node.js services online</text><text x="26" y="220" fill="#15ed00" font-size="8.6">[ OK ] cloudflare edge connected</text><text x="26" y="236" fill="#15ed00" font-size="8.6">[ OK ] render deployment queued</text><text x="26" y="252" fill="#15ed00" font-size="8.6">[ .. ] autonomous bots listening</text><text x="26" y="268" fill="#15ed00" font-size="8.6">[ OK ] build complete / 533</text></g></g><text x="26" y="203" fill="#15ed00" font-size="9">&gt; connection established_</text><rect class="cursor" x="191" y="195" width="5" height="9" fill="#15ed00"/></g>
+<g><rect x="320" y="12" width="246" height="165" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M320 32H566" stroke="#15ed00"/><rect x="321" y="13" width="244" height="19" fill="#15ed00"/><text x="327" y="26" fill="#000" font-size="10" font-weight="700">Program Console</text><text x="518" y="26" fill="#000" font-size="12" font-weight="700">_ □ ×</text><text x="332" y="51" fill="#15ed00" font-size="9">const kingdom = {</text><text x="344" y="68" fill="#15ed00" font-size="9">owner: "DAVIT533",</text><text x="344" y="85" fill="#15ed00" font-size="9">stack: ["JS", "BOTS", "CLOUD"],</text><text x="344" y="102" fill="#15ed00" font-size="9">region: "POTATO-PRIME"</text><text x="332" y="119" fill="#15ed00" font-size="9">};</text><text x="332" y="143" fill="#15ed00" font-size="9">&gt; kingdom.deploy()</text><text x="332" y="161" fill="#15ed00" font-size="8">BUILD SUCCESSFUL // 533</text></g>
+<!-- Desktop shortcuts drawn as icons, no interactive UI. -->
+<g fill="#15ed00" stroke="#15ed00">
+<path d="M780 31H791L795 35H811V53H780Z"/><path d="M842 30H866V54H842Z"/>
+<path d="M780 96H791L795 100H811V118H780Z"/><path d="M843 97H867V120H843Z"/>
+<path d="M780 161H811V184H780Z"/><path d="M843 160H866V184H843Z"/>
+</g>
+<g fill="#000" font-size="15" font-weight="700"><text x="785" y="48">&gt;_</text><text x="848" y="48">N</text><text x="785" y="113">{}</text><text x="849" y="114">◎</text><text x="787" y="178">JS</text><text x="849" y="178">#</text></g>
+<g fill="#15ed00" font-size="8" text-anchor="middle"><text x="796" y="67">Terminal</text><text x="855" y="67">Node.js</text><text x="796" y="132">Compiler</text><text x="855" y="132">Cameras</text><text x="796" y="198">Workers</text><text x="855" y="198">Case files</text></g>
+<g><rect x="130" y="277" width="276" height="155" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M130 297H406" stroke="#15ed00"/><rect x="131" y="278" width="274" height="19" fill="#15ed00"/><text x="137" y="291" fill="#000" font-size="10" font-weight="700">Compiling...</text><text x="358" y="291" fill="#000" font-size="12" font-weight="700">_ □ ×</text><g clip-path="url(#compile)"><g class="code"><text x="141" y="316" fill="#15ed00" font-size="9">0101  node  533   async  { }  1010</text><text x="141" y="330" fill="#15ed00" font-size="9">// EDGE :: NODE :: BOT :: CLOUD</text><text x="141" y="344" fill="#15ed00" font-size="9">0xAF  0x21  0x53  0x10  0xDB</text><text x="141" y="358" fill="#15ed00" font-size="9">0110  await  1001  return  0101</text><text x="141" y="372" fill="#15ed00" font-size="9">queue.dispatch() :: worker.ready</text><text x="141" y="386" fill="#15ed00" font-size="9">1011  stream  0110  event  1001</text><text x="141" y="400" fill="#15ed00" font-size="9">runtime.alive :: packet.received</text><text x="141" y="414" fill="#15ed00" font-size="9">1101  build  0101  deploy  1110</text><text x="141" y="428" fill="#15ed00" font-size="9">0101  node  533   async  { }  1010</text><text x="141" y="442" fill="#15ed00" font-size="9">// EDGE :: NODE :: BOT :: CLOUD</text><text x="141" y="456" fill="#15ed00" font-size="9">0xAF  0x21  0x53  0x10  0xDB</text><text x="141" y="470" fill="#15ed00" font-size="9">0110  await  1001  return  0101</text><text x="141" y="484" fill="#15ed00" font-size="9">queue.dispatch() :: worker.ready</text><text x="141" y="498" fill="#15ed00" font-size="9">1011  stream  0110  event  1001</text><text x="141" y="512" fill="#15ed00" font-size="9">runtime.alive :: packet.received</text><text x="141" y="526" fill="#15ed00" font-size="9">1101  build  0101  deploy  1110</text></g></g></g>
+<g><rect x="416" y="310" width="208" height="170" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M416 330H624" stroke="#15ed00"/><rect x="417" y="311" width="206" height="19" fill="#15ed00"/><text x="423" y="324" fill="#000" font-size="10" font-weight="700">Signal / 533 Hz</text><text x="576" y="324" fill="#000" font-size="12" font-weight="700">_ □ ×</text><rect x="425" y="337" width="190" height="134" fill="url(#grid)"/><g clip-path="url(#wave)"><g class="signal" stroke="#15ed00" stroke-width="1.5"><path transform="translate(0 0)" d="M425 410L431 409L436 374L442 452L450 459L456 351L462 361L467 434L474 444L482 365L488 375L495 430L501 406L507 410L515 388L522 454L529 459L536 351L543 406L550 419L558 381L565 401L574 450L581 420L589 379L597 412L605 411L615 410"/><path transform="translate(190 0)" d="M425 410L431 409L436 374L442 452L450 459L456 351L462 361L467 434L474 444L482 365L488 375L495 430L501 406L507 410L515 388L522 454L529 459L536 351L543 406L550 419L558 381L565 401L574 450L581 420L589 379L597 412L605 411L615 410"/><path transform="translate(380 0)" d="M425 410L431 409L436 374L442 452L450 459L456 351L462 361L467 434L474 444L482 365L488 375L495 430L501 406L507 410L515 388L522 454L529 459L536 351L543 406L550 419L558 381L565 401L574 450L581 420L589 379L597 412L605 411L615 410"/></g></g></g>
+<g><rect x="632" y="246" width="254" height="204" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M632 266H886" stroke="#15ed00"/><rect x="633" y="247" width="252" height="19" fill="#15ed00"/><text x="639" y="260" fill="#000" font-size="10" font-weight="700">Access Monitor</text><text x="838" y="260" fill="#000" font-size="12" font-weight="700">_ □ ×</text><text x="646" y="285" fill="#15ed00" font-size="9">SESSION: DAVIT533 / LOCAL</text><text x="646" y="306" fill="#15ed00" font-size="9">CHANNEL: VISUAL SANDBOX</text><path d="M653 324H865M653 357H865" stroke="#15ed00" stroke-opacity=".5"/><g font-size="13" fill="#15ed00" letter-spacing="4"><text x="652" y="346">D A V I T 5 3 3</text></g><text x="646" y="381" fill="#15ed00" font-size="9">[ OK ] identity loaded</text><text x="646" y="400" fill="#15ed00" font-size="9">[ OK ] workspace connected</text><text x="646" y="423" fill="#15ed00" font-size="9">STATUS: ALL SYSTEMS GREEN</text><circle class="rec" cx="868" cy="281" r="3" fill="#15ed00"/></g>
+<g><rect x="10" y="370" width="300" height="151" rx="2" fill="#000" fill-opacity=".94" stroke="#15ed00"/><path d="M10 390H310" stroke="#15ed00"/><rect x="11" y="371" width="298" height="19" fill="#15ed00"/><text x="17" y="384" fill="#000" font-size="10" font-weight="700">Headquarter surveillance</text><text x="262" y="384" fill="#000" font-size="12" font-weight="700">_ □ ×</text><g transform="translate(-548 171)"> <g clip-path="url(#cam1)">
  <rect x="564" y="227" width="271" height="105" fill="#182c29"/>
  <path d="M564 227L665 265V300L564 332ZM835 227L725 265V300L835 332Z" fill="#233c35"/>
  <path d="M564 227L665 265H725L835 227M564 332L665 300H725L835 332M665 265V300M725 265V300M603 242V319M795 241V320" stroke="#6c9380" stroke-opacity=".5"/>
@@ -99,29 +58,11 @@
  <path class="scan" d="M564 277H835" stroke="#c7e6b5" stroke-opacity=".2" stroke-width="4"/>
  <rect x="564" y="227" width="271" height="105" fill="url(#lines)"/>
  </g>
- <g fill="#bed0b7" font-size="7.5"><text x="572" y="240">CAM 01 / NORTH CORRIDOR</text><text x="572" y="323">02:53:07 / DEMO</text></g><circle class="rec" cx="819" cy="237" r="2.5" fill="#d98d78"/>
- <!-- Camera 02: rain-soaked rooftop -->
- <g clip-path="url(#cam2)">
- <rect x="564" y="345" width="271" height="105" fill="#172a29"/>
- <path d="M564 391H588V371H617V385H633V362H658V390H683V375H699V389H732V367H759V383H789V371H815V390H835V450H564Z" fill="#0b1d1b"/>
- <path d="M564 417L730 394L835 414V450H564Z" fill="#263e35"/><path d="M564 417L730 394L835 414M730 394V450M581 428L764 402M618 443L801 409" stroke="#597e68" stroke-width=".7"/>
- <path d="M787 398V360M775 370H799M779 363H795M787 360L782 354" stroke="#658b7c"/>
- <path d="M649 399H680V416H649Z" fill="#14261f" stroke="#506d5c"/>
- <g stroke="#89ac98" stroke-opacity=".15"><path class="packet" d="M588 350L573 386M622 344L603 391M692 345L678 381M746 350L727 397M808 350L791 391" stroke-dasharray="9 21"/></g>
- <path class="scan" d="M564 395H835" stroke="#c7e6b5" stroke-opacity=".17" stroke-width="4"/>
- <rect x="564" y="345" width="271" height="105" fill="url(#lines)"/>
- </g>
- <g fill="#bed0b7" font-size="7.5"><text x="572" y="358">CAM 02 / ROOFTOP EAST</text><text x="572" y="441">02:53:07 / DEMO</text></g><circle class="rec" cx="819" cy="355" r="2.5" fill="#d98d78"/>
- <!-- Bottom desktop taskbar -->
- <rect y="512" width="900" height="48" fill="#080e14" fill-opacity=".95"/><path d="M0 512H900" stroke="#3c4c52"/>
- <g class="ui" font-size="10">
- <rect x="16" y="523" width="122" height="26" rx="3" fill="#223332" stroke="#4c6962"/><text x="28" y="540" fill="#bad5b5">&gt;_  terminal</text>
- <rect x="145" y="523" width="134" height="26" rx="3" fill="#17242a"/><text x="158" y="540" fill="#a5b7b8">◉  camera-monitor</text>
- <text x="304" y="540" fill="#708b87">JS • BOTS • CLOUD</text>
- </g>
- <text x="870" y="535" text-anchor="end" font-size="8" fill="#adbaad">FICTIONAL DESKTOP / ANIMATED SVG</text>
- <text x="870" y="548" text-anchor="end" font-size="8" fill="#657d78">no affiliation • no live surveillance</text>
- <text x="43" y="499" fill="#788d86" font-size="8" letter-spacing=".5">SESSION 533 / TYPE SLOWLY. BUILD SOMETHING GOOD.</text>
-</g>
-<rect x="1" y="1" width="898" height="558" rx="12" stroke="#4a5c5c"/>
+ <g fill="#15ed00" font-size="7.5"><text x="572" y="240">CAM 01 / NORTH CORRIDOR</text><text x="572" y="323">02:53:07 / DEMO</text></g><circle class="rec" cx="819" cy="237" r="2.5" fill="#15ed00"/>
+</g><text x="19" y="515" fill="#15ed00" font-size="8">CAM 01 / NORTH CORRIDOR</text></g>
+<text x="650" y="477" fill="#15ed00" font-size="12">DAVIT533 // POTATO KINGDOM</text><text x="650" y="495" fill="#15ed00" font-size="9">JavaScript / autonomous bots</text><text x="650" y="512" fill="#15ed00" font-size="9">Cloudflare / Render</text>
+<rect y="536" width="900" height="24" fill="#15ed00"/>
+<g fill="#000" font-size="10" font-weight="700"><text x="9" y="552">▤ Start</text><text x="88" y="552">▣ Cameras</text><text x="210" y="552">&gt;_ Terminal</text><text x="344" y="552">{} Compiler</text><text x="478" y="552">◎ Network</text><text x="826" y="552">02:53</text></g>
+<g stroke="#003600"><rect x="77" y="540" width="119" height="16" rx="2"/><rect x="202" y="540" width="128" height="16" rx="2"/><rect x="336" y="540" width="128" height="16" rx="2"/><rect x="470" y="540" width="123" height="16" rx="2"/></g>
+<rect width="900" height="536" fill="url(#scanlines)" pointer-events="none"/>
 </svg>
