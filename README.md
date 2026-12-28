@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
+  <!-- Animated Cyber Wave Banner -->
+  <img src="https://vercel.app" width="100%" />
 
-<!--
-**Davit533/Davit533** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- Live Typing Terminal -->
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
 
-Here are some ideas to get you started:
+  <br/><br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <!-- Contribution-Eating AI Snake (Auto-switches Light/Dark mode) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+    <img alt="github-snake" src="https://githubusercontent.com" />
+  </picture>
+
+  <br/><br/>
+
+  <!-- 3D Neon Isometric Contribution Skyline -->
+  <img src="https://githubusercontent.com" alt="3D Contribution Skyline" width="100%" />
+</div>
